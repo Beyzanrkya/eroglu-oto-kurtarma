@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sivas Eroğlu Oto Kurtarma ve Çıkma Yedek Parça. 7/24 Profesyonel hizmet.">
+    <title>Eroğlu Premium | Oto Kurtarma & Yedek Parça</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar (Glassmorphism) -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo-area">
+                <img src="assets/logo.png" alt="Eroğlu Logo" class="nav-logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">EROĞLU</span>
+                    <span class="logo-sub">PREMIUM KURTARMA</span>
+                </div>
+            </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Ana Sayfa</a></li>
+                <li><a href="#hizmetler">Hizmetler</a></li>
+                <li><a href="#yedek-parca">Yedek Parça</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="tel:+905442280858" class="btn btn-neon">
+                    <i class="fa-solid fa-phone"></i> Müşteri Temsilcisi
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with AI Generated Background -->
+    <section class="hero" id="hero">
+        <div class="hero-bg" style="background-image: url('assets/hero-bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content reveal">
+            <div class="hero-text">
+                <div class="badge">Sivas Merkez & Çevre İlçeler</div>
+                <h1 class="hero-title">YOLDA KALMAYA <br><span class="text-red">SON VERİN.</span></h1>
+                <p class="hero-desc">7/24 profesyonel oto kurtarma ve garantili çıkma yedek parça hizmetiyle güvendesiniz. Dakikalar içinde yanınızdayız.</p>
+                <div class="hero-buttons">
+                    <a href="tel:+905442280858" class="btn btn-lg btn-red-glow">
+                        <i class="fa-solid fa-truck-fast"></i> Acil Çekici Çağır
+                    </a>
+                    <a href="#yedek-parca" class="btn btn-lg btn-glass">
+                        <i class="fa-solid fa-gears"></i> Parça Sorgula
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services (Glass Cards) -->
+    <section class="services" id="hizmetler">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Ayrıcalıklı <span class="text-red">Hizmetlerimiz</span></h2>
+                <p class="section-desc">Sadece arabanızı değil, gününüzü de kurtarıyoruz.</p>
+            </div>
+            
+            <div class="grid-3">
+                <div class="glass-card reveal">
+                    <div class="card-icon"><i class="fa-solid fa-truck-pickup"></i></div>
+                    <h3>7/24 Hızlı Kurtarma</h3>
+                    <p>Konumunuz neresi olursa olsun, en yakın ekibimiz anında yola çıkar. Beklemek yok, mağduriyet yok.</p>
+                </div>
+                <div class="glass-card reveal reveal-delay-1">
+                    <div class="card-icon"><i class="fa-solid fa-car-battery"></i></div>
+                    <h3>Yerinde Yol Yardım</h3>
+                    <p>Akü takviyesi, lastik değişimi ve ufak arızalar için aracınızı çekmeden yerinde müdahale ediyoruz.</p>
+                </div>
+                <div class="glass-card reveal reveal-delay-2">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Kaskolu Taşıma</h3>
+                    <p>Aracınız çekiciye yüklendiği andan itibaren tam kapsamlı sigorta altındadır. Gözünüz arkada kalmaz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spare Parts Section (Split Layout) -->
+    <section class="spare-parts" id="yedek-parca">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-image reveal">
+                    <img src="assets/parts.png" alt="Orijinal Çıkma Yedek Parça" class="premium-img">
+                    <div class="floating-badge">
+                        <i class="fa-solid fa-check-circle"></i> %100 Test Edildi
+                    </div>
+                </div>
+                <div class="split-text reveal reveal-delay-1">
+                    <h2 class="section-title">Orijinal <span class="text-red">Çıkma Parça</span></h2>
+                    <p class="section-desc">Aracınızın değerini düşürmeyen, bütçenizi koruyan orijinal çıkma parçalar. Peugeot, Opel, Ford ve diğer tüm markalar için dev stok.</p>
+                    
+                    <ul class="premium-list">
+                        <li><i class="fa-solid fa-arrow-right text-red"></i> Motor ve Şanzıman Aksamı</li>
+                        <li><i class="fa-solid fa-arrow-right text-red"></i> Kaporta ve Aydınlatma Grubu</li>
+                        <li><i class="fa-solid fa-arrow-right text-red"></i> Elektronik Beyin ve Tesisat</li>
+                    </ul>
+                    
+                    <a href="https://wa.me/905442280858" target="_blank" class="btn btn-whatsapp-glow mt-2">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp'tan Parça Sor
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="contact-section" id="iletisim">
+        <div class="container reveal">
+            <div class="glass-contact-box">
+                <div class="contact-info">
+                    <h2 class="section-title">İletişime <span class="text-red">Geçin</span></h2>
+                    <p>Sivas Ata Sanayi Bölgesindeki merkezimizde hizmetinizdeyiz.</p>
+                    
+                    <div class="contact-links">
+                        <a href="tel:+905442280858" class="contact-link">
+                            <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span>Acil Hat</span>
+                                <strong>0544 228 08 58</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span>Merkez Ofis</span>
+                                <strong>Ata Sanayi, Sivas</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <!-- Dark mode styled map iframe or placeholder -->
+                    <div class="map-placeholder">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12239.544715840242!2d37.00062330419266!3d39.75344443916942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x407eaa0fb74ce835%3A0x6b1029c42c23f20d!2sAta%20Sanayi%2C%20Sivas%20Merkez%2FSivas!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str" width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-title">EROĞLU</span>
+                    <span class="text-red">PREMIUM</span>
+                </div>
+                <p>&copy; 2026 Tüm Hakları Saklıdır. Profesyonel Oto Kurtarma Çözümleri.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
